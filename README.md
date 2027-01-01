@@ -31,7 +31,7 @@ Object-oriented garden systems.
 - `plant_types`, `garden_analytics`: OOP fundamentals (encapsulation,
   inheritance)
 
-## Garden Exceptions
+## Module 02: Garden Exceptions
 
 Custom exception hierarchy for a watering system.
 
@@ -39,6 +39,29 @@ Custom exception hierarchy for a watering system.
   inheriting from it
 - A watering routine that cleans up properly even when an exception is
   raised (`try` / `finally`)
+
+
+## Module 03: Data Quest
+
+Working with collections and imported modules.
+
+- Core collection types (lists, dicts, sets, tuples) and their methods
+- Importing and using standard library modules
+
+## Module 04: Digital Preservation in the Cyber Archives
+
+File handling with the `open` operation.
+
+- Opening, reading, writing, and closing files safely
+- Using `with` to guarantee files are closed even on error
+
+## Module 05: Code Nexus
+
+Abstract classes and polymorphism.
+
+- Abstract classes and method overriding
+- Subtype polymorphism: different subclasses responding to the same
+  interface in their own way
 
 ## Module 06: Alchemy package
 
@@ -115,7 +138,7 @@ python3 ex1/alien_contact.py
 python3 ex2/space_crew.py
 ```
 
-## Functional programming
+## Module 10: Functional programming
 
 - `sorted`, `filter`, `map` with `lambda`
 - Higher-order functions: functions that take or return functions
